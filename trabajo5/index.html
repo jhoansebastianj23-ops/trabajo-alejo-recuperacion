@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lista de Tareas con Progreso</title>
+<link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+
+<div class="contenedor">
+
+<h1>Lista de Tareas</h1>
+
+<div class="contador">
+<p>Total: <span id="total">0</span></p>
+<p>Completadas: <span id="completadas">0</span></p>
+<p>Pendientes: <span id="pendientes">0</span></p>
+</div>
+
+<div class="formulario">
+<input type="text" id="tareaInput" placeholder="Escribe una tarea...">
+<button id="agregarBtn">Agregar tarea</button>
+</div>
+
+<ul id="listaTareas"></ul>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
